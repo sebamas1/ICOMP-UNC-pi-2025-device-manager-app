@@ -109,7 +109,8 @@ function SensorPanelContainer({ deviceId, sensor }) {
   const data = useSensorData({
     deviceId,
     sensorId: sensor.id,
-    sensorType: sensor.type
+    sensorType: sensor.type,
+    pollMs: 10000
   });
 
   return (
