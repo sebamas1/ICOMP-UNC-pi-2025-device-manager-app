@@ -19,7 +19,7 @@ export async function getDeviceSensors(deviceId) {
 }
 
 // --- Historia de medidas (preferir por deviceId + sensorId) ---
-export async function getSensorHistory({ deviceId, sensorId, sensorType, limit = 50 }) {
+export async function getSensorHistory({ deviceId, sensorId, sensorType, limit = 5 }) {
   // Si tu API expone endpoints por sensorId (recomendado):
   if (deviceId != null && sensorId != null) {
     return fetchJson(`/api/devices/${deviceId}/sensors/${sensorId}/history?limit=${limit}`);
